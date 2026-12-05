@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L3F3L3</title>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- DESKTOP BACKGROUND -->
+    <div id="desktop" class="crt-effect">
+        
+        <!-- DESKTOP ICONS -->
+        <div class="desktop-icons">
+            <!-- Icon 1: About -->
+            <div class="icon" onclick="openWindow('about')">
+                <div class="icon-image">
+                    <img class="icon-image" src="info.png">
+                </div>
+                <span class="icon-text">A propos</span>
+            </div>
+
+            <!-- Icon 2: Projects -->
+            <div class="icon" onclick="openWindow('file')">
+                <div class="icon-image">
+                    <img class="icon-image" src="files.png">
+                </div>
+                <span class="icon-text">Fichiers</span>
+            </div>
+
+            <!-- Icon 4: Themes -->
+            <div class="icon" onclick="openWindow('themes')">
+                <div class="icon-image">
+                    <img class="icon-image" src="theme.png">
+                </div>
+                <span class="icon-text">Thèmes</span>
+            </div>
+
+            <!-- Icon 5: Notepad -->
+            <div class="icon" onclick="openWindow('notepad')">
+                <div class="icon-image">
+                    <img class="icon-image" src="notepad.png">
+                </div>
+                <span class="icon-text">Bloc Note</span>
+            </div>
+            
+            <div class="icon" onclick="openWindow('web')">
+                <div class="icon-image">
+                    <img class="icon-image" src="web.png">
+                </div>
+                    <span class="icon-text">FireRat</span>
+                </div> 
+                
+                    <div class="icon" onclick="openWindow('radio')">
+                <div class="icon-image">
+                    <img src="amp.png">
+                </div>
+                    <span class="icon-text">RatAmp</span>
+                </div> 
+              
+            </div>
+      
+        <!-- WINDOWS -->
+        
+        <!-- About Window -->
+     <div class="window" id="about-window" style="top: 50px; left: 100px; width: 450px; height: 350px;">
+            <div class="window-header">
+                <img src="info.png" class="windowicon"><span class="window-title">A propos</span>
+                <div class="window-controls">
+                    <a href="#" class="window-button minimize-btn" onclick="minimizeWindow('about')">_</a>
+                    <a href="#" class="window-button maximize-btn" onclick="maximizeWindow('about')">□</a>
+                    <a href="#" class="window-button close-btn" onclick="closeWindow('about')">×</a>
+                </div>
+            </div>
+            <div class="window-content">
+                <h3>Salut</h3>
+                <p>Je fais de la musique et d'autre trucs.</p>
+                <br>
+                <img src="ME.png" style="width:300px;">
+                <br>
+                                     <button><a href="https://www.instagram.com/l3f3l3/" target="_blank"><img src="insta.png"><span> Instagram</span></a></button><br> 
+                    <button> <a href="https://www.youtube.com/@L3f3l3" target="_blank"><img src="ytb.png"><span> Youtube</span></a></button><br>
+                     <button><a href="https://x.com/L3F3L3" target="_blank"><img src="twitter.png"><span> Twitter</span></a></button><br>
+  <!--  <button><a href="https://www.twitch.tv/l3f3l3" target="_blank"><img src="tw.png"><span class="icon-text">Twitch</span></div></a></button><br> |-->
+                     <button><a href="https://l3f3l3.bandcamp.com/music" target="_blank"><img src="bandcamp.png"><span> Bandcamp</span></a></button><br> 
+                    <button> <a href="https://soundcloud.com/l3f3l3" target="_blank"><img src="soundcloud.png"><span> Soundcloud</span></a></button><br><br> 
+                <p>Vous pouvez ouvrir d'autres fenêtres en cliquant sur les icônes du bureau ou le menu démarrer</p>
+                <br>
+                <button onclick="closeWindow('about');">OK</button>
+            </div>
+        </div>
+
+        <!-- Projects Window -->
+        <div class="window" id="file-window" style="top: 80px; left: 150px; width: 500px; height: 400px;">
+            <div class="window-header">
+                <img src="file.png" class="windowicon"><span class="window-title">Fichiers</span>
+                <div class="window-controls">
+                    <a href="#" class="window-button minimize-btn" onclick="minimizeWindow('file')">_</a>
+                    <a href="#" class="window-button maximize-btn" onclick="maximizeWindow('file')">□</a>
+                    <a href="#" class="window-button close-btn" onclick="closeWindow('file')">×</a>
+                </div>
+            </div>
+            <div class="window-content" style="padding: 0;">
+              En construction...   
+            </div>
+        </div>
+        
+
+        <!-- Themes Window -->
+        <div class="window" id="themes-window" style="top: 110px; left: 200px; width: 350px; height: 400px;">
+            <div class="window-header">
+                <img src="theme.png" class="windowicon"><span class="window-title">Thèmes</span>
+                <div class="window-controls">
+                    <a href="#" class="window-button minimize-btn" onclick="minimizeWindow('themes')">_</a>
+                    <a href="#" class="window-button maximize-btn" onclick="maximizeWindow('themes')">□</a>
+                    <a href="#" class="window-button close-btn" onclick="closeWindow('themes')">×</a>
+                </div>
+            </div>
+            <div class="window-content">
+                <h3>Thèmes du bureau</h3>
+                <p>Choisissez un thème:</p>
+                <br>
+                
+                <div style="border: 1px inset #c0c0c0; padding: 8px; background: #f0f0f0; margin-bottom: 10px;">
+                    <h4>Thèmes Disponible:</h4>
+                    <div style="margin: 8px 0;">
+                        <input type="radio" id="default-theme" name="theme" value="default" checked onchange="previewTheme('default')">
+                        <label for="default-theme">Classique</label>
+                    </div>
+                    <div style="margin: 8px 0;">
+                        <input type="radio" id="pinky-theme" name="theme" value="pinky" onchange="previewTheme('pinky')">
+                        <label for="pinky-theme">Rêverie</label>
+                    </div>
+                </div>
+
+                <div style="border: 1px inset #c0c0c0; padding: 8px; background: #f0f0f0;">
+                    <h4>Aperçu:</h4>
+                    <div id="theme-preview" style="border: 1px solid #808080; height: 100px; margin: 8px 0; position: relative;">
+                        <div id="preview-desktop" style="width: 100%; height: 100%; background: #008080; position: relative;">
+                            <div id="preview-window" style="background: #c0c0c0; border: 1px outset #c0c0c0; margin: 10px; padding: 0; width: 120px; position: absolute;">
+                                <div id="preview-titlebar" style="background: linear-gradient(90deg, #000080 0%, #0040c0 100%); color: white; padding: 2px 4px; font-size: 9px; font-weight: bold;">Fenêtre d'Example</div>
+                                <div id="preview-content" style="padding: 4px; font-size: 9px; color: #000000; background: #c0c0c0;">Ceci est un aperçu du thème.</div>
+                                <div id="preview-button" style="background: #c0c0c0; border: 1px outset #c0c0c0; margin: 4px; padding: 2px 8px; font-size: 8px; display: inline-block;">Bouton</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <br>
+                <div class="center">
+                    <button onclick="applyCurrentTheme()">Appliquer</button>
+                    <button onclick="closeWindow('themes');">OK</button>
+                    <button onclick="resetTheme()">Réinitialiser</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Notepad Window -->
+        <div class="window" id="notepad-window" style="top: 140px; left: 250px; width: 400px; height: 300px;">
+            <div class="window-header">
+                <img src="notepad.png" class="windowicon"><span class="window-title">Sans Titre - Bloc Note</span>
+                <div class="window-controls">
+                    <a href="#" class="window-button minimize-btn" onclick="minimizeWindow('notepad')">_</a>
+                    <a href="#" class="window-button maximize-btn" onclick="maximizeWindow('notepad')">□</a>
+                    <a href="#" class="window-button close-btn" onclick="closeWindow('notepad')">×</a>
+                </div>
+            </div>
+            <div class="window-content" style="padding: 0;">
+                <textarea id="notepad-text" style="width: 100%; height: 100%; border: none; resize: none; font-family: 'Courier New', monospace; font-size: 16px; padding: 4px;" placeholder="Type your notes here...">Ceci est un editeur de texte.⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀</textarea>
+            </div>
+        </div>
+        
+        <!-- Web Window -->
+        <div class="window" id="web-window" style="top: 120px; left: 280px; width: 400px; height: 300px;">
+            <div class="window-header">
+                <img src="web.png" class="windowicon"><span class="window-title">FireRat</span>
+                <div class="window-controls">
+                    <a href="#" class="window-button minimize-btn" onclick="minimizeWindow('web')">_</a>
+                    <a href="#" class="window-button maximize-btn" onclick="maximizeWindow('web')">□</a>
+                    <a href="#" class="window-button close-btn" onclick="closeWindow('web')">×</a>
+                </div>
+            </div>
+            <div class="window-content" style="padding: 0;">
+              <div class="toolbar">
+                 <p class="toolbox">File</p> <p class="toolbox">Edit</p>  <p class="toolbox">View</p>  <p class="toolbox">Go</p>  <p class="toolbox">Help</p>
+              </div>
+              <div class="favbar">
+                    <br>
+                  <div class="infobox">?<div class="infoboxcontent">Voici vos marque pages, cliquez dessus pour accéder à la page correspondante</div></div></div><br>
+                  <iframe src="./bingle.html" name="webpage" width=100% height=100% frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+          
+                  <!-- Player Window -->
+        <div class="window" id="radio-window" style="top: 120px; left: 280px; width: 400px; height: 300px;">
+            <div class="window-header">
+                <img src="amp.png" class="windowicon"><span class="window-title">RatAmp</span>
+                <div class="window-controls">
+                    <a href="#" class="window-button minimize-btn" onclick="minimizeWindow('radio')">_</a>
+                    <a href="#" class="window-button maximize-btn" onclick="maximizeWindow('radio')">□</a>
+                    <a href="#" class="window-button close-btn" onclick="closeWindow('radio')">×</a>
+                </div>
+            </div>
+            <div class="window-content" style="padding: 0;">
+              En Construction...
+          </div>
+        </div>
+          
+    <!-- TASKBAR -->
+    <div class="taskbar">
+        <div class="start-button" onclick="toggleStartMenu()">
+            <img class="icon-image" src="rat.png">
+            Démarrer
+        </div>
+        
+        <div class="taskbar-items" id="taskbar-items">
+            <!-- Taskbar items will be added here dynamically -->
+        </div>
+
+        <div class="clock" id="clock">
+            12:00 PM
+        </div>
+    </div>
+
+    <!-- START MENU -->
+    <div class="start-menu" id="start-menu">
+        <div class="start-menu-header">
+            <img class="icon-image" src="rat.png">
+            Rat XP
+        </div>
+        <div class="start-menu-items">
+            <div class="start-menu-item" onclick="openWindow('about')">
+                <img class="icon-image" src="info.png">
+                A Propos
+            </div>
+            <div class="start-menu-item" onclick="openWindow('file')">
+                <img class="icon-image" src="files.png">
+                Fichiers
+            </div>
+            <div class="start-menu-separator"></div>
+            <div class="start-menu-item" onclick="openWindow('themes')">
+                <img class="icon-image" src="theme.png">
+                Thèmes
+            </div>
+            <div class="start-menu-item" onclick="openWindow('notepad')">
+                <img class="icon-image" src="notepad.png">
+                Bloc Note
+            </div>
+            <div class="start-menu-separator"></div>
+            <div class="start-menu-item" onclick="openWindow('web')">
+             <img class="icon-image" src="web.png">
+              Mossfox
+            </div>  
+            <div class="start-menu-separator"></div>
+            <div class="start-menu-item" onclick="openWindow('radio')">
+             <img class="icon-image" src="amp.png">
+              RatAmp
+            </div>  
+            <div class="start-menu-separator"></div>
+            <div class="start-menu-item" onclick="showShutdownDialog()">
+                <img class="icon-image" src="off.png">
+                Arrêter...
+            </div>
+        </div>
+    </div>
+  </div>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

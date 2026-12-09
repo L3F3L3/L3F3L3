@@ -354,7 +354,7 @@ button::first-letter  {
     bottom: 0;
     left: 0;
     right: 0;
-    height: 28px;
+    height: 38px;
     background: linear-gradient(90deg, var(--active-titlebar-start) 0%, var(--active-titlebar-end) 100%);
     border-top: 1px solid var(--window-border-dark);
     border-bottom: 1px solid var(--window-border-dark);
@@ -412,7 +412,7 @@ button::first-letter  {
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-    height: 22px;
+    height: 28px;
     display: flex;
     align-items: center;
     font-size: var(--text-size);

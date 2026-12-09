@@ -298,8 +298,8 @@ a, a:hover, a:focus {
 }
 
 .window-button {
-    width: 16px;
-    height: 14px;
+    width: 20px;
+    height: 24px;
     background: var(--button-bg);
     border: 1px outset var(--button-bg);
 	border-radius: 5px;

@@ -373,7 +373,7 @@ button::first-letter  {
     cursor: pointer;
     font-weight: bold;
     margin: 2px;
-    height: 22px;
+    height: 28px;
     display: flex;
     align-items: center;
     gap: 4px;
